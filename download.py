@@ -117,3 +117,4 @@ if __name__ == "__main__":
     print("\n".join([f"{k :<30} : {v}" for k, v in vars(params).items()]))
     params.save_path = os.path.expanduser(params.save_path)
     download(params)
+
