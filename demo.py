@@ -172,4 +172,4 @@ if __name__ == "__main__":
         Demo.run(model, transform, conf.test_transforms, num_hands=100, threshold=0.8, landmarks=args.landmarks)
 
 
-fdgddsfdaasdfad
+fdgddsfdaasdfadad
