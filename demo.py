@@ -170,3 +170,6 @@ if __name__ == "__main__":
     model.eval()
     if model is not None:
         Demo.run(model, transform, conf.test_transforms, num_hands=100, threshold=0.8, landmarks=args.landmarks)
+
+
+fuiijhbjkbjk
