@@ -15,12 +15,6 @@ GestureVision utilizes the **HaGRIDv2** dataset:
 
 ![gestures](images/gestures.png)
 
-The dataset contains diverse subjects (18+ years old), collected mainly indoors with considerable variation in lighting. Subjects showed gestures at distances of 0.5 to 4 meters from the camera.
-
-Example of sample and its annotation:
-
-![example](images/hagrid_samples.jpg)
-
 ## 🔥 Features
 
 - ✅ **Multi-class gesture detection** (33 gesture types)
