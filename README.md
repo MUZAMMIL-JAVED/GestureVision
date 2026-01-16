@@ -26,19 +26,6 @@ GestureVision utilizes the **HaGRIDv2** dataset:
 - ✅ **Multi-GPU training** support
 - ✅ **YOLO & COCO format** converters
 
-## Installation
-
-Clone and install required python packages:
-```bash
-git clone https://github.com/your-username/gesturevision.git
-cd gesturevision
-# Create virtual env by conda or venv
-conda create -n gestures python=3.11 -y
-conda activate gestures
-# Install requirements
-pip install -r requirements.txt
-```
-
 ## Downloads
 
 We split the train dataset into 34 archives by gestures because of the large size of data. Download and unzip them from the following links:
