@@ -99,7 +99,7 @@ def download(args):
         os.system(f"wget {urls['annotations']} -O {dataset}/ann.zip")
 
 
-def parse_arguments() -> argparse.Namespace:
+ parse_arguments() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Download dataset...")
 
     parser.add_argument("-a", "--annotations", action="store_true", help="Download annotations")
