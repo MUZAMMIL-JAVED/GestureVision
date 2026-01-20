@@ -86,7 +86,7 @@ GESTURES = (
     "no_gesture",
 )
 
- = os.path.expanduser("./gesturevision/dataset/")
+DATASET = os.path.expanduser("./gesturevision/dataset/")
 
 
 def download(args):
