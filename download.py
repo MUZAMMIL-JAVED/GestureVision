@@ -109,7 +109,7 @@ def parse_arguments() -> argparse.Namespace:
     parser.add_argument("-p", "--save_path", type=str, default=DATASET, help="Save path")
 
     known_args, _ = parser.parse_known_args()
-     known_args
+    return known_args
 
 
 if __name__ == "__main__":
