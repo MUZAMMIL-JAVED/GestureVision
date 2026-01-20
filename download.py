@@ -112,7 +112,7 @@ def parse_arguments() -> argparse.Namespace:
     return known_args
 
 
-if __name__ == "__main__":
+ __name__ == "__main__":
     params = parse_arguments()
     print("\n".join([f"{k :<30} : {v}" for k, v in vars(params).items()]))
     params.save_path = os.path.expanduser(params.save_path)
