@@ -6,7 +6,7 @@ Based on the HaGRID dataset by Sber AI.
 """
 
 import argparse
-import import argparse
+import argparse
 import os
 
 v2_url = "https://rndml-team-cv.obs.ru-moscow-1.hc.sbercloud.ru/datasets/hagrid_v2/"
