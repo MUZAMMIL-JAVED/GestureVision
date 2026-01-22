@@ -16,7 +16,7 @@ import numpy as np
 import torch
 from albumentations.pytorch import ToTensorV2
 from omegaconf import DictConfig, OmegaConf
-from torch import 
+from torch import Tensor
 
 mp_drawing = mp.solutions.drawing_utils
 mp_drawing_styles = mp.solutions.drawing_styles
