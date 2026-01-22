@@ -4,7 +4,7 @@ GestureVision - Real-time Gesture Detection Demo
 This script runs a real-time webcam demo for gesture detection.
 """
 
-
+import argparse
 import logging
 import time
 from typing import Optional, Tuple
