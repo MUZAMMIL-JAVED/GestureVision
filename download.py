@@ -12,7 +12,7 @@ v2_url = "https://rndml-team-cv.obs.ru-moscow-1.hc.sbercloud.ru/datasets/hagrid_
 main_url = "https://rndml-team-cv.obs.ru-moscow-1.hc.sbercloud.ru/datasets/hagrid/hagrid_dataset_new_554800/"
 
 urls = {
-    "call": f"{main_url}hagrid_dataset/call.zip",
+   
     "dislike": f"{main_url}hagrid_dataset/dislike.zip",
     "fist": f"{main_url}hagrid_dataset/fist.zip",
     "four": f"{main_url}hagrid_dataset/four.zip",
